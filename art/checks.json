@@ -1,0 +1,264 @@
+{
+  "source_grids": {
+    "water-2017-10m.tif": "03c05927f461adb30bc919f65a8f914e8244af8e5d18d396dd9e501d8cf277ca",
+    "water-2018-10m.tif": "174ad9da6acd4f10a44669aecd681030099c815b986bf4a4c6e55485728d82d7",
+    "water-2019-10m.tif": "e2fa28587e791970cadf98f373228806f922b7a759a9e7c2d97c95d5a5fc371d",
+    "water-2020-10m.tif": "c068806c8c29085d29921d60386c2ab32326fa1125401d604790ed5c52c271b9",
+    "water-2021-10m.tif": "93b6784b7bb66c95e3ee54f8e43a467fec73cfdfd7e81a7230433d1106e06385",
+    "water-2022-10m.tif": "84944ff7ae71c666d5a7aa57dabf0bb7c7d10406792a2d3dba6d39ea00366bb7",
+    "water-2023-10m.tif": "c9659ee117042b883bf940cda3c8fa0fb35de22752d01d57f6a0c124cc32b711",
+    "water-2024-10m.tif": "398e078fa102e181361bb91b8a16fec281f291a4fa2aaaec371a72a0fea9603a",
+    "water-2025-10m.tif": "946ccc30ffde1b3617c322cece7e219b8678eb18366eaf54d037cbc0672b2d38",
+    "water-2026-10m.tif": "152479114e5bcdddf142c2665bfd54097fd119e88e3cf2317413665958f5f9f5",
+    "water-2024-30m.tif": "141cfaba0d8604d1273928617b248f3a63433bd97fb7e23c712627d2815adb93",
+    "water-2026-30m.tif": "3dbf0b688f920c5686e01fda3be0e2a1daf2d5c36f2c42e086b85c8f91bd0e2d"
+  },
+  "csv": {
+    "areas.csv": "23a7d1c6c370c162caed31a0d1febe38444688981d5721c8231bfa29ee1c6651",
+    "pairs.csv": "cc567ae0b81c2bcaabb4e656f9bccb04b34fc55263bcbfcc2a436761acb38630",
+    "windows.csv": "6cacdfdb4ae68f81b3202be57b23fe1299b49c2fa35992a1136cb6063aee00e7"
+  },
+  "zones": "e0aeec5c5f3caf74fb8f1edc533c5b73afbe58849eeb78719c1af71723be3fc1",
+  "masks": "9717a5f8189f3321708c672d30451ed8a9ff7963bcb8942812579e92e62e7853",
+  "nearest_pair": [
+    41,
+    [
+      2024,
+      2026
+    ]
+  ],
+  "rows_validated": {
+    "areas": 28,
+    "pairs": 45,
+    "windows": 8
+  },
+  "grid_10m": {
+    "full-grid": {
+      "total_cells": 27310842,
+      "nonsea_2024": 13030748,
+      "nonsea_2026": 13030789,
+      "sea_to_nonsea": 76083,
+      "nonsea_to_sea": 76042,
+      "different": 152125,
+      "difference": 41
+    },
+    "eleven-zones": {
+      "total_cells": 3649997,
+      "nonsea_2024": 962544,
+      "nonsea_2026": 996351,
+      "sea_to_nonsea": 63167,
+      "nonsea_to_sea": 29360,
+      "different": 92527,
+      "difference": 33807
+    },
+    "rest-of-grid": {
+      "total_cells": 23660845,
+      "nonsea_2024": 12068204,
+      "nonsea_2026": 12034438,
+      "sea_to_nonsea": 12916,
+      "nonsea_to_sea": 46682,
+      "different": 59598,
+      "difference": -33766
+    },
+    "palm-jebel-ali": {
+      "total_cells": 662606,
+      "nonsea_2024": 197890,
+      "nonsea_2026": 219937,
+      "sea_to_nonsea": 24815,
+      "nonsea_to_sea": 2768,
+      "different": 27583,
+      "difference": 22047
+    },
+    "jebel-ali-port": {
+      "total_cells": 657140,
+      "nonsea_2024": 228885,
+      "nonsea_2026": 229840,
+      "sea_to_nonsea": 5983,
+      "nonsea_to_sea": 5028,
+      "different": 11011,
+      "difference": 955
+    },
+    "bluewaters": {
+      "total_cells": 27212,
+      "nonsea_2024": 3677,
+      "nonsea_2026": 4013,
+      "sea_to_nonsea": 601,
+      "nonsea_to_sea": 265,
+      "different": 866,
+      "difference": 336
+    },
+    "dubai-harbour": {
+      "total_cells": 58192,
+      "nonsea_2024": 29195,
+      "nonsea_2026": 27154,
+      "sea_to_nonsea": 1357,
+      "nonsea_to_sea": 3398,
+      "different": 4755,
+      "difference": -2041
+    },
+    "palm-jumeirah": {
+      "total_cells": 312002,
+      "nonsea_2024": 72509,
+      "nonsea_2026": 77757,
+      "sea_to_nonsea": 6187,
+      "nonsea_to_sea": 939,
+      "different": 7126,
+      "difference": 5248
+    },
+    "the-world": {
+      "total_cells": 919811,
+      "nonsea_2024": 63161,
+      "nonsea_2026": 68970,
+      "sea_to_nonsea": 7740,
+      "nonsea_to_sea": 1931,
+      "different": 9671,
+      "difference": 5809
+    },
+    "jumeirah-bay": {
+      "total_cells": 105373,
+      "nonsea_2024": 21273,
+      "nonsea_2026": 23527,
+      "sea_to_nonsea": 2459,
+      "nonsea_to_sea": 205,
+      "different": 2664,
+      "difference": 2254
+    },
+    "naia-island": {
+      "total_cells": 48344,
+      "nonsea_2024": 0,
+      "nonsea_2026": 7957,
+      "sea_to_nonsea": 7957,
+      "nonsea_to_sea": 0,
+      "different": 7957,
+      "difference": 7957
+    },
+    "creek-extension-and-canal": {
+      "total_cells": 157469,
+      "nonsea_2024": 149563,
+      "nonsea_2026": 139320,
+      "sea_to_nonsea": 88,
+      "nonsea_to_sea": 10331,
+      "different": 10419,
+      "difference": -10243
+    },
+    "port-rashid-maritime-city": {
+      "total_cells": 175949,
+      "nonsea_2024": 45249,
+      "nonsea_2026": 45704,
+      "sea_to_nonsea": 2198,
+      "nonsea_to_sea": 1743,
+      "different": 3941,
+      "difference": 455
+    },
+    "dubai-islands": {
+      "total_cells": 525899,
+      "nonsea_2024": 151142,
+      "nonsea_2026": 152172,
+      "sea_to_nonsea": 3782,
+      "nonsea_to_sea": 2752,
+      "different": 6534,
+      "difference": 1030
+    }
+  },
+  "grid_30m": {
+    "total_cells": 3034538,
+    "nonsea_2024": 1458468,
+    "nonsea_2026": 1461271,
+    "sea_to_nonsea": 5460,
+    "nonsea_to_sea": 2657,
+    "different": 8117,
+    "difference": 2803
+  },
+  "graphics": {
+    "main": {
+      "sha256": "654b95175a522b535ca552fc1883b0c923de57714d58bf86862c58237d3692a1",
+      "maps": [
+        {
+          "utm": "EPSG:32640",
+          "resolution_m": 10,
+          "extent_cells": [
+            0,
+            0,
+            5514,
+            4953
+          ],
+          "png_sha256": "8234fffc55ce7f5ab5402786d1a50518c735f9a6a4195e43536f12b48456ddbf",
+          "halo_cells": 3,
+          "scale": 0.19949220166848022,
+          "svg_x": 50,
+          "svg_y": 239,
+          "svg_width": 1100,
+          "svg_height": 988.0848748639826
+        }
+      ],
+      "png_sha256": "d03df21dc4f1d9b472a2897b2165b5a5788916c1da1720cb8fb0e0db3f48a218"
+    },
+    "detail": {
+      "sha256": "0086fe54b82aa2f7da1c217993bdfb2d7fd281012ec427a35b7253a5d210db45",
+      "maps": [
+        {
+          "utm": "EPSG:32640",
+          "resolution_m": 10,
+          "extent_cells": [
+            495,
+            3280,
+            1745,
+            4530
+          ],
+          "png_sha256": "dc9610922ccacb01972460c63a63e4133df8567d4de0f4abfa0a567228163c97",
+          "halo_cells": 0,
+          "scale": 0.428,
+          "svg_x": 50,
+          "svg_y": 536,
+          "svg_width": 535,
+          "svg_height": 535.0,
+          "selection": "palm-jebel-ali",
+          "context": "2024 classes"
+        },
+        {
+          "utm": "EPSG:32640",
+          "resolution_m": 10,
+          "extent_cells": [
+            3395,
+            1245,
+            4645,
+            2495
+          ],
+          "png_sha256": "9e75b69075bdbeb06141b43bf83dc1e2c27234b4dae4a3bd505c42136758c362",
+          "halo_cells": 0,
+          "scale": 0.428,
+          "svg_x": 615,
+          "svg_y": 536,
+          "svg_width": 535,
+          "svg_height": 535.0,
+          "selection": "creek-extension-and-canal",
+          "context": "2024 classes"
+        }
+      ],
+      "png_sha256": "9fc659f671af450e819b47d336d8d840f7479558ce5d39682553d42f153bb6f5"
+    },
+    "cover": {
+      "sha256": "01dbe68bf5616e4359856561f45681bc1000993c0365331125420b346640fd97",
+      "maps": [
+        {
+          "utm": "EPSG:32640",
+          "resolution_m": 10,
+          "extent_cells": [
+            491,
+            3404,
+            1741,
+            4422
+          ],
+          "png_sha256": "63d9c15cc7bee8abf94331b5b6c1ffed918a6cd09eb5ebac228acb577881c37c",
+          "halo_cells": 2,
+          "scale": 0.416,
+          "svg_x": 340,
+          "svg_y": 158,
+          "svg_width": 520,
+          "svg_height": 423.488
+        }
+      ],
+      "png_sha256": "76efbf29f1382a24f3819fcccdca39761387fb89413e36610d644448fc774e10"
+    }
+  }
+}

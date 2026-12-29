@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How 152,125 changes on Dubai’s coast add up to 41 grid cells | Taza Research</title>
+<link rel="canonical" href="@@URL@@">
+<meta name="description" content="@@DESC@@">
+<meta property="og:title" content="Two maps of Dubai’s coast, just 41 cells apart in total">
+<meta property="og:description" content="@@DESC@@">
+<meta property="og:type" content="article">
+<meta property="og:url" content="@@URL@@">
+<meta property="og:image" content="@@URL@@cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Palm Jebel Ali in detail. Across the 10 m coastal grid, 152,125 cells changed class between 2024 and 2026. The two non-sea totals differed by 41 cells.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">@@SCHEMA@@</script>
+<style>@@CSS@@</style>
+</head>
+<body>
+<header><a href="/research/">Taza Research</a> <a href="/research/satellite/">Dubai from Orbit</a> <a href="#map">Map</a> <a href="#method">Method</a> <a href="#reuse">Graphics &amp; data</a> <a href="/">Dubai map</a></header>
+<main>
+<section class="hero">
+<div><div class="tag">Dubai from Orbit &nbsp; / &nbsp; 2024 and 2026</div>
+<h1>How 152,125 changes add up to <em>just 41</em></h1>
+<p>On two satellite maps of Dubai’s coast, 76,083 squares left the sea class and 76,042 went the other way. That left 41 more cells outside the sea mask in 2026. The count alone cannot measure new land.</p>
+<p id="byline">Taza Research &nbsp; · &nbsp; 29 December 2026 &nbsp; · &nbsp; <a href="areas.csv" download>Download the counts</a></p></div>
+<figure class="balance">@@PLOT@@<figcaption>Each dot compares two years on the 10 m grid. Of the <a href="#compare">45 pairs</a>, 2024 and 2026 had the closest totals and the second most changes.</figcaption></figure>
+</section>
+<section id="map" class="rule top">
+<div class="interactive" hidden>
+<div class="actions">
+<label>Part of the coast<select id="area">@@OPTIONS@@</select></label>
+<label>Grid<select id="grid"><option value="10">10 metres</option><option value="30">30 metres</option></select></label>
+<label>Layer<select id="mode"><option value="change">Changes</option><option>2024</option><option>2026</option></select></label>
+<a href="#map" id="state-link">Link to this view ↗</a></div>
+<div class="tools">
+<figure>
+<div class="titleline"><span id="map-title"></span><span>↑ Grid north</span></div>
+<canvas id="coast" role="img" aria-label="Dubai coast map"></canvas>
+<div class="scale"><span id="scale-line"></span><span id="scale-text"></span></div>
+<div class="legend" id="legend-diff"><span><i class="dot" style="background:#ff945c"></i>Sea to non-sea</span><span><i class="dot" style="background:#5cebe0"></i>Non-sea to sea</span><span><i class="dot" style="background:#fff;border:1px solid"></i>Both directions</span></div>
+<div class="legend" id="legend-mask" hidden><span><i class="dot" style="background:#092735"></i>Sea</span><span><i class="dot" style="background:#294c5c"></i>Non-sea</span></div>
+<figcaption class="note"><span id="map-hint"></span> <span id="context">The surrounding area is muted and excluded from the counts.</span></figcaption>
+</figure>
+<div class="side">
+<div class="tag" id="mesh"></div><h2 id="display-name"></h2>
+<div class="line positive"><span>Sea to non-sea</span><b id="gain"></b></div>
+<div class="bar positive"><i id="gain-bar"></i></div>
+<div class="line negative"><span>Non-sea to sea</span><b id="loss"></b></div>
+<div class="bar negative"><i id="loss-bar"></i></div>
+<dl>
+<div><dt>Different cells</dt><dd id="different"></dd></div>
+<div><dt>Net non-sea</dt><dd><span id="difference"></span><small id="sq"></small></dd></div>
+<div><dt>Non-sea in 2024</dt><dd id="a24"></dd></div>
+<div><dt>Non-sea in 2026</dt><dd id="a26"></dd></div>
+</dl>
+<div id="outcome" class="sr" aria-live="polite"></div>
+<p class="small"><span id="scale-note"></span> Both bars use the same scale within a view. The scale changes when you select an area.</p>
+<div class="zones"><button data-zone="full-grid">Full grid</button><button data-zone="eleven-zones">11 zones</button><button data-zone="rest-of-grid">Outside them</button><button data-zone="palm-jebel-ali">Palm Jebel Ali</button><button data-zone="creek-extension-and-canal">Creek &amp; canal</button></div>
+<p class="small">Sea means water mapped as connected to the Gulf. Non-sea includes isolated lakes and ponds. Tides, haze and narrow channels can change a cell’s classification.</p>
+</div>
+</div>
+</div>
+<figure id="fallback" class="plate"><img src="main.png" width="2400" height="3000" alt="The full grid shows 76,083 cells moving out of the sea class and 76,042 moving into it."><figcaption>Two annual classifications of the same grid. The complete counts for each zone are in the table below.</figcaption></figure>
+</section>
+<section class="rule divide">
+<h2>Start at Palm Jebel Ali. Then look inland.</h2>
+<div><p>The orange edges of Palm Jebel Ali are easy to pick out. Across that zone, 24,815 cells left the sea class and 2,768 entered it. The balance was +22,047 non-sea cells.</p>
+<p>Follow the coast northeast to Dubai Creek. In the Creek and canal zone, 10,331 cells entered the sea class and only 88 left it. The two areas pull the total in opposite directions.</p>
+<p>Putting all 11 zones together gives a balance of <strong>+33,807 cells</strong>. Take everything outside those outlines and the balance is <strong>−33,766</strong>. The grid extends beyond the emirate boundary into neighbouring coastal waters.</p>
+<details class="detail"><summary>See the counts by zone</summary>
+<table><caption>2024 to 2026 · 10 m cells</caption><thead><tr><th scope="col">Area</th><th scope="col">Left sea</th><th scope="col">Entered sea</th><th scope="col">Net non-sea</th></tr></thead><tbody>@@TABLE@@</tbody></table>
+<p class="small">The 11 individual rows form one subtotal. Add the rest of the grid to that subtotal to reach the full count. <a href="areas.csv">CSV for both grids</a></p></details></div>
+</section>
+<section id="compare" class="rule divide">
+<h2>We chose the closest pair</h2>
+<div><p>Ten annual maps from 2017 through 2026 give 45 ways to pick two different years. We looked at every pair and chose the smallest difference between the two non-sea totals. The next closest pair, 2018 and 2021, was 759 cells apart.</p>
+<p>The surprise was how close the same pair came to the other extreme. Only 2019 and 2024 had more individual cells disagree, with 152,252. Among the eight pairs two years apart, 2024 and 2026 came first on both measures.</p>
+<p>There was a dip in between. The 2025 map had 12,999,940 non-sea cells, over 30,000 fewer than either endpoint.</p>
+<div class="interactive vrd" hidden style="margin-top:20px"><label>Compare two annual maps · 10 m grid<select id="pair" aria-label="Two annual maps">@@PAIRS@@</select></label>
+<dl aria-live="polite"><div><dt>Different cells</dt><dd id="both"></dd></div><div><dt>Net non-sea</dt><dd id="residual"></dd></div></dl>
+<p class="small"><strong id="dates"></strong>. <span id="rates"></span></p></div>
+<p class="small"><a href="pairs.csv" download>Download all 45 pairs</a></p></div>
+</section>
+<section class="rule divide">
+<h2>What happens to the thin edges?</h2>
+<div><p>Take a square of nine cells. Count the centre only if <em>all nine</em> switched in the same direction. That removes isolated changes along the waterline. The 10 m grid now has 30,380 centres leaving the sea class and 40,924 entering it. The sign reverses.</p>
+<div class="interactive" hidden>
+<div class="vary"><label>Cell size<select id="s-grid"><option value="10">10 metres</option><option value="30">30 metres</option></select></label><label>Square<select id="window"><option value="1">1 × 1</option><option value="3" selected>3 × 3</option><option value="5">5 × 5</option><option value="7">7 × 7</option></select></label></div>
+<dl aria-live="polite"><div><dt>Qualifying centres</dt><dd id="screen-total"></dd></div><div><dt>Net non-sea</dt><dd id="screen-net"></dd></div></dl>
+<p class="small" id="screen-note"></p></div>
+<p>The squares can overlap. A centre is eligible only when the entire square fits inside the grid. This is a check on the shape of the changes. Counting the centres as separate islands or multiplying by the area of each square would give a misleading result.</p>
+<p class="small"><a href="windows.csv" download>Download the eight comparisons</a></p></div>
+</section>
+<section id="method" class="rule divide">
+<h2>How much confidence does 41 deserve?</h2>
+<div><p>Forty-one cells is exact for these two files. It tells us little about how much dry land appeared. On the same footprint the 30 m Landsat maps put the difference at +2,803 cells, or +2.5227 km². On the 10 m grid it is +0.0041 km². A larger cell, different observation dates and different instruments can all move the result.</p>
+<p>We used Taza’s annual sea classifications. The 10 m product uses Sentinel-2 with a Landsat fallback where fewer than three clear observations are available. The two products therefore share some source information. The masks do not identify each fallback cell.</p>
+<p>The source classifies water using two spectral indices and a frequency threshold of at least half the valid observations. Connectivity to the Gulf is modelled, with allowance for narrow crossings. An isolated pond can count as non-sea. The maps cannot establish reclamation, erosion, ownership or the cause of a change at a particular site.</p>
+<p>The full grid contains 5,514 columns by 4,953 rows in WGS 84 / UTM zone 40N. We assigned cells to zones by their centres. For the counts we compared integer classes before rounding any areas.</p>
+<p class="small"><a href="https://github.com/taza-ae/dubai-coastline/blob/v1.1.2/METHOD.md">Source method</a> · <a href="https://doi.org/10.5281/zenodo.25753247">Source edition</a> · <a href="https://github.com/taza-ae/dubai-coastline-balance/tree/v1.0.0/src">Grid files</a></p></div>
+</section>
+<section id="reuse" class="rule">
+<div class="divide"><h2>Use the maps</h2><div>
+<p>The two graphics and tables are available under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Keep the source credits and note any changes.</p>
+<p class="small">Taza Research · <a href="@@URL@@">Dubai coastline balance</a>. Contains modified Copernicus Sentinel data (2017–2026). Landsat imagery courtesy of the U.S. Geological Survey.</p>
+<p class="small"><a href="https://github.com/taza-ae/dubai-coastline-balance">Reproduce the study</a> · <a href="https://huggingface.co/datasets/taza-ae/dubai-coastline-balance">Browse the tables</a></p>
+<!--archive-link--></div></div>
+<div class="paired">
+<figure class="plate"><a href="main.png"><img alt="Dubai’s coastline, with 76,083 cells leaving the sea class and 76,042 entering it." width="2400" height="3000" src="main.png" loading="lazy"></a><figcaption>Full study grid · <a href="main.png" download>PNG</a> · <a href="main.svg" download>SVG</a></figcaption></figure>
+<figure class="plate"><a href="detail.png"><img alt="The eleven zones and the rest of the grid have nearly opposite balances. Close views of Palm Jebel Ali and the Creek are shown at the same scale." width="2400" height="3000" src="detail.png" loading="lazy"></a><figcaption>Two locations at the same scale · <a href="detail.png" download>PNG</a> · <a href="detail.svg" download>SVG</a></figcaption></figure>
+</div>
+</section>
+</main>
+<footer><a href="/research/">Taza Research</a><a href="/research/satellite/">More satellite studies</a></footer>
+<script id="facts" type="application/json">@@FACTS@@</script>
+<script id="spans" type="application/json">@@MAP@@</script>
+<script>@@SCRIPT@@</script>
+</body>
+</html>

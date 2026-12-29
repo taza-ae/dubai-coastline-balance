@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Cite Taza Research and keep the satellite credits in NOTICE.md."
+type: dataset
+title: "Dubai coastal change on satellite grids, 45 annual map pairs from 2017 to 2026"
+authors:
+  - name: "Taza Research"
+    website: "https://taza.ae/research/"
+date-released: 2026-12-29
+version: "1.0.0"
+repository-code: "https://github.com/taza-ae/dubai-coastline-balance"
+url: "https://taza.ae/research/satellite/dubai-coastline-balance/"
+license: CC-BY-4.0

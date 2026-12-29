@@ -1,0 +1,36 @@
+{
+  "title": "Dubai coastal change on satellite grids, 45 annual map pairs from 2017 to 2026",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Taza Research",
+      "type": "organizational"
+    }
+  ],
+  "version": "v1.0.0",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Dubai",
+    "Coastal change",
+    "Earth observation",
+    "Sentinel-2",
+    "Landsat",
+    "Water classification",
+    "Remote sensing",
+    "Taza Research"
+  ],
+  "description": "<p>What does a near tie in mapped area hide? In 2024 and 2026, 76,083 cells left the Gulf-connected sea class and 76,042 entered it. The non-sea totals differed by just 41 cells, yet 152,125 cells changed class. Among 45 pairs of annual maps on the 10 m grid, this pair had the closest totals and the second highest number of switches.</p><p>The release contains 12 classified GeoTIFFs, 11 study zones, three comparison tables, an offline map explorer, two printable figures and code to rebuild the analysis. A 30 m comparison and a neighbourhood test show why the difference cannot measure physical land reclamation. Non-sea includes isolated water bodies.</p><p><a href=\"https://taza.ae/research/satellite/dubai-coastline-balance/\">Interactive study</a> · <a href=\"https://huggingface.co/datasets/taza-ae/dubai-coastline-balance\">Data tables</a> · <a href=\"https://doi.org/10.5281/zenodo.25753247\">Source method and series</a></p><p>Taza Research. Contains modified Copernicus Sentinel data (2017–2026). Landsat imagery courtesy of the U.S. Geological Survey. See NOTICE.md for source credits and rights.</p>",
+  "related_identifiers": [
+    {
+      "identifier": "https://taza.ae/research/satellite/dubai-coastline-balance/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25753247",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    }
+  ]
+}

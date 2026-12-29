@@ -1,0 +1,74 @@
+{
+  "water-2017-10m.tif": {
+    "parent_sha256": "bf65937e0864e9c79ce43ab252fec36edea5495f4335b54d191ed0fde4073af8",
+    "packed_bits_sha256": "552cf6ad1ab7591d6552a1f9ebc41bf389d32eb05f22d181aea2a5621cb01629",
+    "sha256": "03c05927f461adb30bc919f65a8f914e8244af8e5d18d396dd9e501d8cf277ca",
+    "minimum_observations": 4
+  },
+  "water-2018-10m.tif": {
+    "parent_sha256": "f365a0fea2f88b5dc7b586dc8ed5a930388cd82c31cdb25d71312419005c1685",
+    "packed_bits_sha256": "7562c6fc655d21b69bde2cb74ec6de3659ffa35888539a76b49ee3954f7d62a7",
+    "sha256": "174ad9da6acd4f10a44669aecd681030099c815b986bf4a4c6e55485728d82d7",
+    "minimum_observations": 0
+  },
+  "water-2019-10m.tif": {
+    "parent_sha256": "8f18530f7c31e2d3a8fe32db1aeb6b4a8face11a093322b721853c27606204df",
+    "packed_bits_sha256": "13f33f02ef552ab3fa7871ad0dd297731dacafcd6bef14cd97fd393290d53d61",
+    "sha256": "e2fa28587e791970cadf98f373228806f922b7a759a9e7c2d97c95d5a5fc371d",
+    "minimum_observations": 2
+  },
+  "water-2020-10m.tif": {
+    "parent_sha256": "75f4e47ac0d396cca8417d14e092dbfad24c3301044bafca49278b49cca673ef",
+    "packed_bits_sha256": "481cba53a4f7ed921416c7896881df00f07aaae5aebfde7d111cc6bc8223850f",
+    "sha256": "c068806c8c29085d29921d60386c2ab32326fa1125401d604790ed5c52c271b9",
+    "minimum_observations": 1
+  },
+  "water-2021-10m.tif": {
+    "parent_sha256": "24dcf4befd5c4486765feb7449a315ba7f2ce6a2393ffa1eb0a323afd15f0022",
+    "packed_bits_sha256": "157fb7ef49835b3d2ccbde24dc36a7f7e8be09b35476dded33f1b62f1e9d07af",
+    "sha256": "93b6784b7bb66c95e3ee54f8e43a467fec73cfdfd7e81a7230433d1106e06385",
+    "minimum_observations": 1
+  },
+  "water-2022-10m.tif": {
+    "parent_sha256": "541d6d21e194c610501027e4d69c2d72eebf8ca328851604c39587aaa5a599de",
+    "packed_bits_sha256": "e71b2fc477b66df074c0393faba73d0244121df8be990001cd601a8fd1f86c0e",
+    "sha256": "84944ff7ae71c666d5a7aa57dabf0bb7c7d10406792a2d3dba6d39ea00366bb7",
+    "minimum_observations": 2
+  },
+  "water-2023-10m.tif": {
+    "parent_sha256": "3776be3db86e2e5c9c67a08af33835ed003647dda51516326a6b86aa090484c4",
+    "packed_bits_sha256": "4fbdf03e25c41fe319a626bd44a59916b6dd2b5e57aa7bfc4bbb8f7123b2c7d0",
+    "sha256": "c9659ee117042b883bf940cda3c8fa0fb35de22752d01d57f6a0c124cc32b711",
+    "minimum_observations": 3
+  },
+  "water-2024-10m.tif": {
+    "parent_sha256": "0eec19181b3681b583d88edbcde3193ca63b5cce05413b0ad401ec49ed29aae5",
+    "packed_bits_sha256": "13b707898af0fc824efbc02037e80dbaf7b762f93d29e874b1bb2a04a76a9027",
+    "sha256": "398e078fa102e181361bb91b8a16fec281f291a4fa2aaaec371a72a0fea9603a",
+    "minimum_observations": 2
+  },
+  "water-2024-30m.tif": {
+    "parent_sha256": "ef9574f6bce5d36f45c7558c45aae920520c5987959b18a783f1b125464c8725",
+    "packed_bits_sha256": "063840aecb6f2d2ab758f0f99a125dd30edb64070a604581a7b94752ec905822",
+    "sha256": "141cfaba0d8604d1273928617b248f3a63433bd97fb7e23c712627d2815adb93",
+    "minimum_observations": 13
+  },
+  "water-2025-10m.tif": {
+    "parent_sha256": "fe444c7fa8fcc0cfefe918a9dd5fddb089dbf0fd1c35caa08cc09d7e768324f6",
+    "packed_bits_sha256": "26371bd286446c12442e686aa4f0883dea987b2b69912e43f6e1c3a4288f12af",
+    "sha256": "946ccc30ffde1b3617c322cece7e219b8678eb18366eaf54d037cbc0672b2d38",
+    "minimum_observations": 2
+  },
+  "water-2026-10m.tif": {
+    "parent_sha256": "d011c651de742129be1778cb27ccc7502e0e17375f5ba6a62721a0285aa51d81",
+    "packed_bits_sha256": "4232792091fa6d8f1488c1ee6dd7a522e82f128760ebcdedd3fe44349e83963b",
+    "sha256": "152479114e5bcdddf142c2665bfd54097fd119e88e3cf2317413665958f5f9f5",
+    "minimum_observations": 2
+  },
+  "water-2026-30m.tif": {
+    "parent_sha256": "ef073c8509bc936c5991b546d58f0619e4393251a6e4c9090c1415df376f7ebc",
+    "packed_bits_sha256": "6396ce8f326a94c2b681ff36690a0ec66c1355926ae709265e1b885b4ee2da9e",
+    "sha256": "3dbf0b688f920c5686e01fda3be0e2a1daf2d5c36f2c42e086b85c8f91bd0e2d",
+    "minimum_observations": 12
+  }
+}

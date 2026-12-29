@@ -1,0 +1,27 @@
+{
+  "id": "dubai-coastline-balance",
+  "title": "How 152,125 changes on Dubai’s coast add up to 41 grid cells",
+  "dek": "On Dubai’s 10 m coastal grid, 76,083 cells left the sea class between 2024 and 2026 and 76,042 entered it. Explore both maps, all 11 zones and a second grid.",
+  "url": "https://taza.ae/research/satellite/dubai-coastline-balance/",
+  "credit": "Taza Research · Contains modified Copernicus Sentinel data (2017–2026). Landsat imagery courtesy of the U.S. Geological Survey.",
+  "source": "https://doi.org/10.5281/zenodo.25753247",
+  "tables": [
+    [
+      "areas.csv",
+      28,
+      "Counts by area and grid"
+    ],
+    [
+      "pairs.csv",
+      45,
+      "All pairs of annual 10 m maps"
+    ],
+    [
+      "windows.csv",
+      8,
+      "Neighbourhood checks"
+    ]
+  ],
+  "image": "main.png",
+  "alt": "152,125 cells changed class. The two non-sea totals differed by 41. This comparison cannot establish physical land gain."
+}
