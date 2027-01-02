@@ -102,7 +102,7 @@ Compare the output with [art/checks.json](art/checks.json). The reference run ve
 
 ## Citation and reuse
 
-Taza Research (2026). *How 152,125 changes on Dubai’s coast add up to 41 grid cells*. Version 1.0.0. [Study and interactive maps](https://taza.ae/research/satellite/dubai-coastline-balance/).
+[Taza Research (taza.ae)](https://taza.ae/) (2026). *How 152,125 changes on Dubai’s coast add up to 41 grid cells*. Version 1.0.0. [Study and interactive maps](https://taza.ae/research/satellite/dubai-coastline-balance/).
 
 Original analysis, tables, maps and text are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code is available under MIT. See [NOTICE.md](NOTICE.md) for attribution, upstream rights and modifications.
 
